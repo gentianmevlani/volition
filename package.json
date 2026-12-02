@@ -1,0 +1,47 @@
+{
+  "name": "@jargonaut/volition",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "Pre-tool agent firewall, test-tamper guard, Ed25519 mandate receipts, and hash-chained audit ledger for Claude Code, Cursor, Codex, and Antigravity.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "cursor",
+    "codex",
+    "antigravity",
+    "guardrails",
+    "test-tamper-guard",
+    "agent-security",
+    "hooks",
+    "volition"
+  ],
+  "bin": {
+    "volition": "dist/volition.mjs"
+  },
+  "files": [
+    "dist/",
+    "docs/",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ship-gate/volition.git"
+  },
+  "homepage": "https://github.com/Ship-gate/volition#readme",
+  "bugs": {
+    "url": "https://github.com/Ship-gate/volition/issues"
+  }
+}
